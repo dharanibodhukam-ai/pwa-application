@@ -1,0 +1,31 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  text-align: center;
+}
+
+header {
+  background: #ff5722;
+  color: white;
+  padding: 15px;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 10px;
+  width: 200px;
+}
+
+button {
+  background: green;
+  color: white;
+  padding: 10px;
+  border: none;
+}
